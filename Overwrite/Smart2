@@ -1,7 +1,7 @@
 [YAML]
 proxy-groups*:
   where:
-    name: 'AI|YouTube|Scholar|Google|Apple|Microsoft|Telegram|Others'
+    name: '/^AI|YouTube|Scholar|Google|Apple|Microsoft|Telegram|Others/'
   set:
     +proxies:
       - Proxy
