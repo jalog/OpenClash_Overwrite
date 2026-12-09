@@ -1,0 +1,13 @@
+proxy-groups*:
+  where:
+    name: 'AI|YouTube|Scholar|Google|Apple|Microsoft|Telegram|Others'
+  set:
+    +proxies:
+      - Proxy
+      - 香港自动
+      - 美国自动
+      - 台湾自动
+      - 日本自动
+      - 新加坡自动
+      - 韩国自动
+      - 其他自动
