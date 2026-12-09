@@ -467,11 +467,11 @@
 #       value:
 
 # 示例：使用 <> 批量更新
-# <proxy-groups>*:
-#   where:
-#     type: url-test
-#   set:
-#     interval: 300
+<proxy-groups>*:
+  where:
+    type: url-test
+  set:
+    interval: 300
 
 # ----------------------------------------------------------
 
