@@ -1,33 +1,46 @@
 [YAML]
++rules:
+  - DOMAIN-SUFFIX,gh-proxy.com,DIRECT
 proxy-groups+:
   - name: "香港自动"
+    icon: "https://gh-proxy.com/https://raw.githubusercontent.com/Giveupmoon/Clash_Rules_Yaml/main/Icon/hongkong.png"
     type: url-test
     include-all-proxies: true
     filter: "(?i)香港"
   - name: "美国自动"
+    icon: "https://gh-proxy.com/https://raw.githubusercontent.com/Giveupmoon/Clash_Rules_Yaml/main/Icon/unitedstates.png"
     type: url-test
     include-all-proxies: true
     filter: "(?i)美国"
   - name: "台湾自动"
+    icon: "https://gh-proxy.com/https://raw.githubusercontent.com/Giveupmoon/Clash_Rules_Yaml/main/Icon/taiwan.png"
     type: url-test
     include-all-proxies: true
     filter: "(?i)台湾"
   - name: "日本自动"
+    icon: "https://gh-proxy.com/https://raw.githubusercontent.com/Giveupmoon/Clash_Rules_Yaml/main/Icon/japan.png"
     type: url-test
     include-all-proxies: true
     filter: "(?i)日本"
   - name: "新加坡自动"
+    icon: "https://gh-proxy.com/https://raw.githubusercontent.com/Giveupmoon/Clash_Rules_Yaml/main/Icon/singapore.png"
     type: url-test
     include-all-proxies: true
     filter: "(?i)新加坡"
   - name: "韩国自动"
+    icon: "https://gh-proxy.com/https://raw.githubusercontent.com/Giveupmoon/Clash_Rules_Yaml/main/Icon/korea.png"
     type: url-test
     include-all-proxies: true
     filter: "(?i)韩国"
   - name: "其他自动"
+    icon: "https://gh-proxy.com/https://raw.githubusercontent.com/Giveupmoon/Clash_Rules_Yaml/main/Icon/other.png"
     type: url-test
     include-all-proxies: true
     filter: "(?i)俄罗斯|加拿大|印度"
+  - name: "手动选择"
+    icon: "https://gh-proxy.com/https://raw.githubusercontent.com/Giveupmoon/Clash_Rules_Yaml/main/Icon/select.png"
+    type: select
+    include-all-proxies: true
 proxy-groups*:
   where:
     name: Proxy
@@ -40,3 +53,4 @@ proxy-groups*:
       - 新加坡自动
       - 韩国自动
       - 其他自动
+      - 手动选择
